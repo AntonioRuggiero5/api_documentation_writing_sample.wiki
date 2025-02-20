@@ -22,6 +22,45 @@ What can you expect as a response?
 ## Functionality
 What can one do using the Strip API?
 
-As a developr, using the Stripe API you can:
+As a developer, using the Stripe API you can:
 - check balance on a credit card
 - ...
+### Balance
+You can use the balance request to learn what amount is available on a credit card.
+
+`GET` operation is possible only for this request!
+
+End-point for this operation:
+
+`{{baseUrl}}/v1/balance`
+#### Responses
+Responses will return under codes.
+
+Code `200: OK`
+
+`{
+    "object": "balance",
+    "available": [
+        {
+            "amount": 0,
+            "currency": "usd",
+            "source_types": {
+                "card": 0
+            }
+        }
+    ],
+    "livemode": false,
+    "pending": [
+        {
+            "amount": 0,
+            "currency": "usd",
+            "source_types": {
+                "card": 0
+            }
+        }
+    ]
+}`
+
+
+#### Parameters:
+Parameter 1 - this is when you should use it; optional/mandatory, type, prefixed values, etc.
