@@ -20,7 +20,7 @@ Use this API to help set up a new Stripe account and resolve processing errors.
 
 <img width="228" alt="Screenshot 2025-02-28 at 10 50 56" src="https://github.com/user-attachments/assets/f2cd581f-8672-4945-a4a5-5e4e3bba5c40" />
 
-4. 
+4. This reference guide will assist you when you test in Postman.
 
 ## Download Stripe API in Postman
 
@@ -30,6 +30,18 @@ Stripe has made their API documentation available in testing grounds that you ca
 2. Search for 'stripedev' in the search bar and select 'stripe developer APIs'.
 
 ![Screenshot 2025-02-28 at 11 31 54](https://github.com/user-attachments/assets/2bd15ea4-6cce-4148-986a-ca58880c466a)
+
+3. Postman will open a page with multiple APIs. You can either select the most recent one, or select "Stripe Developers" to access all APIs. Select your preference.
+4. You should now be looking at your Postman workspace with the navigation bar on the left (options: collections, environments, monitors, history). Select collections.
+5. All APIs will be locked. You need to unlock the API by forking it (making a copy of all resources).
+6. Select your API, and click on the three dots. Select 'create a fork'.
+
+![Screenshot 2025-02-28 at 11 47 00](https://github.com/user-attachments/assets/e4933299-0f44-45cf-8079-a71a456fb59c)
+
+7. Label the fork so that it stands out from other collections. This fork should copy to your Workspace. Select 'fork collection' when ready to copy.
+
+![Screenshot 2025-02-28 at 11 48 29](https://github.com/user-attachments/assets/e15c450d-2ada-44f6-bd7a-7ee2f3ef51ad)
+
 
 ## How to Authenticate to the Stripe API
  -> go there, do the thing, obtain API key
