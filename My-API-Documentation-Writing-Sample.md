@@ -22,6 +22,14 @@ Use this API to help set up a new Stripe account and resolve processing errors.
 
 4. 
 
+## Download Stripe API in Postman
+
+Stripe has made their API documentation available in testing grounds that you can use in Postman. In Postman and Github, you can test different commands and controls while modifying your website and business's payment methods.
+
+1. Download Postman and create account.
+2. Search for 'stripedev' in the search bar and select 'stripe developer APIs'.
+
+![Screenshot 2025-02-28 at 11 31 54](https://github.com/user-attachments/assets/2bd15ea4-6cce-4148-986a-ca58880c466a)
 
 ## How to Authenticate to the Stripe API
  -> go there, do the thing, obtain API key
