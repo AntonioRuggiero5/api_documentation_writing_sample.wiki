@@ -1,8 +1,16 @@
-This is the technical writing portfolio of Antonio Ruggiero.
-
 # Sample Strip API Documentation
 ## Introduction
- -> what is Stripe; what's this API about; Use this API for financial services of online store.
+**What is Stripe?**
+
+Stripe is a financial services company that assists businesses in accepting online and in-person payments. Stripe software runs in the background as your point-of-sale (POS) system accepts payments. Stripe is the safe infrastructure that smoothly withdraws money from customers' accounts and deposits the money in the business's accounts, and vice-versa for product returns.
+
+**What is this API about?**
+
+This API helps developers and engineers navigate through Stripe's testing platform when setting up an account.
+
+**How to use this API documentation**
+
+Use this API for financial services of online store
 
 ## How to Connect to the Stripe API
 ... to connect to the Stripe API, you need to use the https://api.stripe.com base URL.
