@@ -52,6 +52,24 @@ Stripe has made their API documentation available in testing grounds that you ca
 8. Stripe API will autopopulate in your collections in the editable version.
 
 ## How to Authenticate to the Stripe API
+Stripe needs to know the identity of each user, so you need an API key that is unique to you.
+
+Follow these steps to obtain your API key:
+1. Go to your Strip test dashboard.
+
+`https://dashboard.stripe.com/test/dashboard`
+
+2. Select the 'developers' button at the bottom of the navigation bar and click on 'API keys'.
+
+<img width="219" alt="Screenshot 2025-02-28 at 12 16 33" src="https://github.com/user-attachments/assets/6d155ab1-85b9-4a57-9494-a41206de71c0" />
+
+3. You should see a publishable key and secret key. Click on the secret key to copy it to the clipboard.
+
+4. Go to Postman and open the Stripe API.
+
+5. In the main window, you'll find a smaller navigation bar with overview, authorization, scripts, variables, and runs. Select 'Authorization'.
+
+6. Make sure your **Auth Type** is 'Bearer Token'. Paste your secret key in the token box.
  -> go there, do the thing, obtain API key
 Stripe API support the following types of authentication:
 - bearer token
