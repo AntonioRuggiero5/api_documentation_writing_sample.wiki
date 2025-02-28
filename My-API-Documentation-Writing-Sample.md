@@ -6,15 +6,22 @@ Stripe is a financial services company that assists businesses in accepting onli
 
 **What is this API about?**
 
-This API helps developers and engineers navigate through Stripe's testing platform when setting up an account.
+This API helps developers and engineers navigate Stripe's testing platform when setting up an account and addressing processing errors.
 
 **How to use this API documentation**
 
-Use this API for financial services of online store
+Use this API to help set up a new Stripe account and resolve processing errors.
 
 ## How to Connect to the Stripe API
-... to connect to the Stripe API, you need to use the https://api.stripe.com base URL.
-You also need to register for an account on stripe.com, to get full access...
+1. Connect to the Stripe API with the https://api.stripe.com base URL.
+2. Register for an account on stripe.com for full access.
+3. Locate the navigation bar to the left. 'Click' on "developers" at the bottom and select API reference.
+<img width="231" alt="Screenshot 2025-02-28 at 10 49 20" src="https://github.com/user-attachments/assets/430386a2-8fcf-4c8e-a899-fe16b591155f" />
+
+<img width="228" alt="Screenshot 2025-02-28 at 10 50 56" src="https://github.com/user-attachments/assets/f2cd581f-8672-4945-a4a5-5e4e3bba5c40" />
+
+4. 
+
 
 ## How to Authenticate to the Stripe API
  -> go there, do the thing, obtain API key
