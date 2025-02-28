@@ -14,8 +14,11 @@ Use this API to help set up a new Stripe account and resolve processing errors.
 
 ## How to Connect to the Stripe API
 1. Connect to the Stripe API with the https://api.stripe.com base URL.
+
 2. Register for an account on stripe.com for full access.
+
 3. Locate the navigation bar to the left. 'Click' on "developers" at the bottom and select API reference.
+
 <img width="231" alt="Screenshot 2025-02-28 at 10 49 20" src="https://github.com/user-attachments/assets/430386a2-8fcf-4c8e-a899-fe16b591155f" />
 
 <img width="228" alt="Screenshot 2025-02-28 at 10 50 56" src="https://github.com/user-attachments/assets/f2cd581f-8672-4945-a4a5-5e4e3bba5c40" />
@@ -27,13 +30,17 @@ Use this API to help set up a new Stripe account and resolve processing errors.
 Stripe has made their API documentation available in testing grounds that you can use in Postman. In Postman and Github, you can test different commands and controls while modifying your website and business's payment methods.
 
 1. Download Postman and create account.
+
 2. Search for 'stripedev' in the search bar and select 'stripe developer APIs'.
 
 ![Screenshot 2025-02-28 at 11 31 54](https://github.com/user-attachments/assets/2bd15ea4-6cce-4148-986a-ca58880c466a)
 
 3. Postman will open a page with multiple APIs. You can either select the most recent one, or select "Stripe Developers" to access all APIs. Select your preference.
+
 4. You should now be looking at your Postman workspace with the navigation bar on the left (options: collections, environments, monitors, history). Select collections.
+
 5. All APIs will be locked. You need to unlock the API by forking it (making a copy of all resources).
+
 6. Select your API, and click on the three dots. Select 'create a fork'.
 
 ![Screenshot 2025-02-28 at 11 47 00](https://github.com/user-attachments/assets/e4933299-0f44-45cf-8079-a71a456fb59c)
@@ -42,6 +49,7 @@ Stripe has made their API documentation available in testing grounds that you ca
 
 ![Screenshot 2025-02-28 at 11 48 29](https://github.com/user-attachments/assets/e15c450d-2ada-44f6-bd7a-7ee2f3ef51ad)
 
+8. Stripe API will autopopulate in your collections in the editable version.
 
 ## How to Authenticate to the Stripe API
  -> go there, do the thing, obtain API key
