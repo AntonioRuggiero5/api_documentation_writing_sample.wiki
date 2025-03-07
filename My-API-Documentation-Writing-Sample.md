@@ -73,7 +73,7 @@ Follow these steps to obtain your API key:
  -> go there, do the thing, obtain API key
 Stripe API support the following types of authentication:
 - bearer token
- -for example: "Authorization: Bearer sk_test_51QuFVnDN3unLLX2UeM1xZHrHoS0Xyi2O72ZsZ7B51cvaJBn9smrtL0INrUnKo6bMfqcOEOV9FJouloO5vF0XnKG800xlP6hVk2"
+ -for example:
 
 ## Requests and Responses of the Stripe API
 
